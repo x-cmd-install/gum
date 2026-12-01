@@ -30,8 +30,8 @@ x install gum
 
 评分最低的几项:
 
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Code-Review** (4/10) — Found 9/19 approved changesets -- score normalized to 4
+- **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## 源代码
@@ -47,22 +47,22 @@ x install gum
 
 ## 流行度
 
-- **Star**: 24,725 · **Fork**: 770 · **开放 issue**: 492 · **贡献者**: 79
+- **Star**: 24,742 · **Fork**: 774 · **开放 issue**: 493 · **贡献者**: 79
 
 ## 累计统计
 
-- **发布数**: 29 · **已合并 PR**: 399 · **开放 PR**: 77 · **已关闭 issue**: 343 · **开放 issue**: 149 · **提交数**: 686
+- **发布数**: 29 · **已合并 PR**: 399 · **开放 PR**: 77 · **已关闭 issue**: 343 · **开放 issue**: 150 · **提交数**: 686
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 3 | 1 | 3 | 2 |
-| last60d | 2026-10-01 | 0 | 0 | 16 | 1 | 10 | 2 |
-| 90d | 2026-09-01 | 2 | 3 | 21 | 1 | 13 | 4 |
-| last180d | 2026-06-03 | 3 | 8 | 39 | 3 | 29 | 9 |
-| 360d | 2025-12-05 | 3 | 25 | 59 | 4 | 39 | 29 |
-| last720d | 2024-12-10 | 10 | 122 | 75 | 34 | 100 | 148 |
+| 30d | 2026-11-01 | 0 | 0 | 2 | 1 | 4 | 2 |
+| last60d | 2026-10-02 | 0 | 0 | 16 | 1 | 11 | 2 |
+| 90d | 2026-09-02 | 2 | 3 | 21 | 1 | 14 | 4 |
+| last180d | 2026-06-04 | 3 | 8 | 38 | 3 | 30 | 9 |
+| 360d | 2025-12-06 | 3 | 25 | 59 | 4 | 40 | 29 |
+| last720d | 2024-12-11 | 10 | 113 | 75 | 33 | 101 | 143 |
 
 ## Release 资产
 
@@ -145,4 +145,4 @@ gum 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T08:58:57Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T17:34:33Z._
