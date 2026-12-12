@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 24,866 · **Forks**: 735 · **Open issues**: 493 · **Contributors**: 79
+- **Stars**: 24,857 · **Forks**: 733 · **Open issues**: 493 · **Contributors**: 79
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 0 | 15 | 0 | 3 | 2 |
-| last60d | 2026-10-12 | 0 | 0 | 28 | 1 | 11 | 2 |
-| 90d | 2026-09-12 | 1 | 1 | 32 | 1 | 11 | 3 |
-| last180d | 2026-06-14 | 3 | 8 | 51 | 3 | 29 | 8 |
-| 360d | 2025-12-16 | 3 | 24 | 72 | 3 | 40 | 29 |
-| last720d | 2024-12-21 | 10 | 103 | 88 | 30 | 99 | 118 |
+| 30d | 2026-11-12 | 0 | 0 | 15 | 0 | 3 | 2 |
+| last60d | 2026-10-13 | 0 | 0 | 28 | 1 | 10 | 2 |
+| 90d | 2026-09-13 | 1 | 1 | 32 | 1 | 11 | 3 |
+| last180d | 2026-06-15 | 3 | 7 | 51 | 3 | 29 | 8 |
+| 360d | 2025-12-17 | 3 | 24 | 72 | 3 | 40 | 29 |
+| last720d | 2024-12-22 | 10 | 103 | 88 | 30 | 99 | 118 |
 
 ## Release assets
 
@@ -145,4 +145,4 @@ Install metadata for gum lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:41:40Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:26:56Z._
