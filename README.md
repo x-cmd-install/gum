@@ -26,13 +26,13 @@ Total: **4,888** lines of code across **75** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **5.2 / 10**
+Overall score: **5.1 / 10**
 
 Lowest-scoring checks:
 
 - **Code-Review** (4/10) — Found 9/19 approved changesets -- score normalized to 4
+- **Maintained** (4/10) — 4 commit(s) and 1 issue activity found in the last 90 days -- score normalized to 4
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## Source
 
@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 24,868 · **Forks**: 738 · **Open issues**: 493 · **Contributors**: 79
+- **Stars**: 24,876 · **Forks**: 738 · **Open issues**: 493 · **Contributors**: 79
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 0 | 17 | 0 | 3 | 2 |
-| last60d | 2026-10-14 | 0 | 0 | 29 | 1 | 10 | 2 |
-| 90d | 2026-09-14 | 1 | 1 | 33 | 1 | 11 | 3 |
-| last180d | 2026-06-16 | 3 | 7 | 53 | 3 | 29 | 8 |
-| 360d | 2025-12-18 | 3 | 24 | 73 | 3 | 40 | 29 |
-| last720d | 2024-12-23 | 10 | 103 | 90 | 30 | 99 | 118 |
+| 30d | 2026-11-14 | 0 | 0 | 17 | 0 | 3 | 2 |
+| last60d | 2026-10-15 | 0 | 0 | 29 | 1 | 10 | 2 |
+| 90d | 2026-09-15 | 1 | 1 | 33 | 1 | 11 | 3 |
+| last180d | 2026-06-17 | 3 | 7 | 53 | 3 | 29 | 8 |
+| 360d | 2025-12-19 | 3 | 24 | 73 | 3 | 40 | 29 |
+| last720d | 2024-12-24 | 10 | 103 | 90 | 30 | 99 | 118 |
 
 ## Release assets
 
@@ -145,4 +145,4 @@ Install metadata for gum lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:53:16Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:36:00Z._
