@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 24,815 · **Forks**: 670 · **Open issues**: 493 · **Contributors**: 79
+- **Stars**: 24,818 · **Forks**: 672 · **Open issues**: 493 · **Contributors**: 79
 
 ## Totals (cumulative)
 
-- **Releases**: 29 · **Merged PRs**: 399 · **Open PRs**: 103 · **Closed issues**: 343 · **Open issues**: 150 · **Commits**: 686
+- **Releases**: 29 · **Merged PRs**: 399 · **Open PRs**: 106 · **Closed issues**: 343 · **Open issues**: 150 · **Commits**: 686
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 0 | 29 | 0 | 1 | 0 |
-| last60d | 2026-10-28 | 0 | 0 | 34 | 1 | 7 | 2 |
-| 90d | 2026-09-28 | 0 | 0 | 44 | 1 | 11 | 2 |
-| last180d | 2026-06-30 | 3 | 7 | 62 | 3 | 29 | 8 |
-| 360d | 2026-01-01 | 3 | 24 | 84 | 3 | 40 | 29 |
-| last720d | 2025-01-06 | 10 | 102 | 101 | 30 | 98 | 118 |
+| 30d | 2026-11-28 | 0 | 0 | 32 | 0 | 1 | 0 |
+| last60d | 2026-10-29 | 0 | 0 | 37 | 1 | 7 | 2 |
+| 90d | 2026-09-29 | 0 | 0 | 47 | 1 | 11 | 2 |
+| last180d | 2026-07-01 | 3 | 7 | 65 | 3 | 29 | 8 |
+| 360d | 2026-01-02 | 3 | 24 | 87 | 3 | 40 | 29 |
+| last720d | 2025-01-07 | 10 | 101 | 103 | 30 | 97 | 118 |
 
 ## Release assets
 
@@ -145,4 +145,4 @@ Install metadata for gum lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:34:04Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:23:09Z._
